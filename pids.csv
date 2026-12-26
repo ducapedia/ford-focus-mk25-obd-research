@@ -1,0 +1,28 @@
+request_id,response_id,request,signal,status,data_hex,interpretation
+7E0,7E8,2216C1,fuel level,preferred,31 C7,(256*A+B)*100/32768
+720,728,226185,fuel candidate,discrepant,1D,A*100/255
+720,728,226180,odometer,dash_consistent,16 F8 04,(65536*A+256*B+C)/10
+7E1,7E9,2211B3,gear candidate,unresolved,06,Check against selector and shaft speeds
+7E0,7E8,221410,injection pulse width candidate,raw,00 00,Scale pending
+7E0,7E8,221120,air fuel ratio candidate,raw,04 CE,Scale pending
+7E0,7E8,221124,refueling candidate,raw,00,Bit mapping pending
+7E0,7E8,2216A9,fuel flag candidate,raw,00,Bit mapping pending
+7DF,7E8,0104,load,observed,8B,Keep separate from 7E9
+7DF,7E9,0104,load,observed,00,Keep separate from 7E8
+7DF,7E8,010C,rpm,observed,,
+7DF,7E9,010C,rpm,observed,,
+7DF,7E8,010D,speed,observed,,
+7DF,7E9,010D,speed,observed,,
+7DF,7E8,0105,coolant,observed,,
+7DF,7E9,0105,coolant,observed,,
+7DF,,012F,fuel level,no_data,,Session specific
+7DF,,0110,MAF,no_data,,Session specific
+7DF,,015E,fuel rate,no_data,,Session specific
+7DF,,01A6,odometer,no_data,,Session specific
+7DF,,0151,fuel type,no_data,,Session specific
+7E0,7E8,22F45E,extended query,rejected,7F 22 31,PCM only
+7E0,7E8,221E19,extended query,rejected,7F 22 31,PCM only
+7E0,7E8,221E1F,extended query,rejected,7F 22 31,PCM only
+7E0,7E8,22F462,extended query,rejected,7F 22 31,PCM only
+7E0,7E8,221E1C,extended query,rejected,7F 22 31,PCM only
+7E0,7E8,2211BD,extended query,rejected,7F 22 31,PCM only
