@@ -48,3 +48,12 @@ Run `python3 test_vectors.py` offline with Python 3. The tests check arithmetic 
 3. Compare transmission bytes with time-aligned input and output shaft speeds over steady gears and shifts.
 
 Contributions should include model year, engine, transmission, adapter, operating state, request, response and independent reference. Remove VIN, routes, credentials and device identifiers. Share only short, relevant frames.
+
+## Licensing and citation
+
+- Documentation and original catalog content and arrangement — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Code and tests — [MIT](LICENSE-MIT).
+
+See [LICENSE](LICENSE) for scope and attribution. Individual facts, PID identifiers, readings and mathematical formulas carry no claim of exclusivity here.
+
+**Suggested dataset citation** · Eduardo Duca (2026). *Ford Focus Mk2.5 OBD field research*. [GitHub](https://github.com/ducapedia/ford-focus-mk25-obd-research). [Citation metadata](CITATION.cff).

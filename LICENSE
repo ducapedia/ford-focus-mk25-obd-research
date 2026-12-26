@@ -1,0 +1,25 @@
+Copyright (c) 2026 Eduardo Duca (@ducapedia)
+
+Research materials — CC BY 4.0
+
+The original documentation, including README.md, and the original text,
+selection and arrangement of pids.csv are licensed under the Creative
+Commons Attribution 4.0 International License to the extent protected.
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+When sharing covered material, give appropriate credit, link to the
+license, retain required notices and indicate any changes. Suggested credit:
+
+Eduardo Duca, Ford Focus Mk2.5 OBD field research (2026), CC BY 4.0
+https://github.com/ducapedia/ford-focus-mk25-obd-research
+
+No exclusive rights are claimed over bare facts, identifiers, individual
+measurements or mathematical formulas. Citation for independent use of
+these facts is appreciated. The dataset citation in CITATION.cff refers
+to the research materials. Third-party rights remain with their holders.
+
+Software — MIT
+
+Source code, scripts and tests, including test_vectors.py, are licensed
+under the MIT License reproduced in LICENSE-MIT. A scholarly citation is
+optional for software and does not replace the required MIT notices.

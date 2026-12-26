@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: dataset
+title: "Ford Focus Mk2.5 OBD field research"
+message: "Please cite Eduardo Duca and link to this repository. See LICENSE for the separate terms for research materials and software."
+authors:
+  - family-names: Duca
+    given-names: Eduardo
+    website: https://github.com/ducapedia
+date-released: "2026-12-26"
+url: https://github.com/ducapedia/ford-focus-mk25-obd-research
+repository-code: https://github.com/ducapedia/ford-focus-mk25-obd-research
+license: CC-BY-4.0
