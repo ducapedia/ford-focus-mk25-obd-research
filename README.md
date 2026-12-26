@@ -6,6 +6,10 @@
 
 [Module-specific catalog](pids.csv) · [Offline regression tests](test_vectors.py)
 
+## Automatic transmission
+
+[Transmission logger v0.1 alpha](transmission/) · [25 acquisition entries](transmission/pids.csv) · [Aggregated field samples](transmission/samples/auditoria_captura.json). Offline tests and replay are available. Live collection still needs validation.
+
 ## Fuel level
 
 The table shows two responses captured about 7.4 seconds apart. Headers and lengths are hexadecimal. A, B and C start after the positive response service and echoed identifier.

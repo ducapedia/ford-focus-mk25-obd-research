@@ -1,0 +1,376 @@
+[
+  {
+    "module": "720",
+    "command": "226180",
+    "signal": "odometer",
+    "identity": "validada",
+    "scale": "validada",
+    "count": 214,
+    "values": [
+      {
+        "raw": "16DFBD",
+        "count": 214,
+        "decoded": {
+          "raw_uint": 1499069,
+          "odometer_km": 149906.9
+        }
+      }
+    ]
+  },
+  {
+    "module": "720",
+    "command": "226185",
+    "signal": "ic_fuel",
+    "identity": "corroborada",
+    "scale": "significado_pendente",
+    "count": 1047,
+    "values": [
+      {
+        "raw": "2E",
+        "count": 1047,
+        "decoded": {
+          "raw_uint": 46,
+          "ic_fuel_pct_unresolved": 18.03921568627451
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E0",
+    "command": "221120",
+    "signal": "af_ratio",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 214,
+    "values": [
+      {
+        "raw": "04CE",
+        "count": 214,
+        "decoded": {
+          "raw_uint": 1230
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E0",
+    "command": "221124",
+    "signal": "refuelling",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 172,
+    "values": [
+      {
+        "raw": "00",
+        "count": 172,
+        "decoded": {
+          "raw_uint": 0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E0",
+    "command": "221410",
+    "signal": "fuelpw",
+    "identity": "corroborada",
+    "scale": "pendente",
+    "count": 191,
+    "values": [
+      {
+        "raw": "0000",
+        "count": 191,
+        "decoded": {
+          "raw_uint": 0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E0",
+    "command": "2216A9",
+    "signal": "fli_f",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 220,
+    "values": [
+      {
+        "raw": "00",
+        "count": 220,
+        "decoded": {
+          "raw_uint": 0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E0",
+    "command": "2216C1",
+    "signal": "fuel_level",
+    "identity": "corroborada",
+    "scale": "corroborada",
+    "count": 205,
+    "values": [
+      {
+        "raw": "51C7",
+        "count": 205,
+        "decoded": {
+          "raw_uint": 20935,
+          "fuel_pct_candidate": 63.8904985915
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E0",
+    "command": "226180",
+    "signal": "pcm_odo_m",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 222,
+    "values": [
+      {
+        "raw": "07551C",
+        "count": 222,
+        "decoded": {
+          "raw_uint": 480540
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "22090B",
+    "signal": "pca_amp",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 104,
+    "values": [
+      {
+        "raw": "F4",
+        "count": 104,
+        "decoded": {
+          "raw_uint": 244
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "220926",
+    "signal": "hrsh_shft",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 119,
+    "values": [
+      {
+        "raw": "00",
+        "count": 119,
+        "decoded": {
+          "raw_uint": 0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211B0",
+    "signal": "tcc",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 106,
+    "values": [
+      {
+        "raw": "0000",
+        "count": 106,
+        "decoded": {
+          "raw_uint": 0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211B3",
+    "signal": "gear",
+    "identity": "corroborada",
+    "scale": "corroborada",
+    "count": 88,
+    "values": [
+      {
+        "raw": "06",
+        "count": 88,
+        "decoded": {
+          "raw_uint": 6,
+          "gear_candidate": 3.0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211B4",
+    "signal": "tss",
+    "identity": "corroborada",
+    "scale": "alternativas",
+    "count": 175,
+    "values": [
+      {
+        "raw": "0000",
+        "count": 175,
+        "decoded": {
+          "raw_uint": 0,
+          "rpm_div4_candidate": 0.0,
+          "rpm_div8_candidate": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211B5",
+    "signal": "oss",
+    "identity": "corroborada",
+    "scale": "alternativas",
+    "count": 79,
+    "values": [
+      {
+        "raw": "0000",
+        "count": 79,
+        "decoded": {
+          "raw_uint": 0,
+          "rpm_div4_candidate": 0.0,
+          "rpm_div8_candidate": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211B6",
+    "signal": "tr",
+    "identity": "corroborada",
+    "scale": "pendente",
+    "count": 103,
+    "values": [
+      {
+        "raw": "8C",
+        "count": 103,
+        "decoded": {
+          "raw_uint": 140
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211B7",
+    "signal": "gear_ratio",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 115,
+    "values": [
+      {
+        "raw": "4000",
+        "count": 115,
+        "decoded": {
+          "raw_uint": 16384
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2211C0",
+    "signal": "epc",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 76,
+    "values": [
+      {
+        "raw": "76",
+        "count": 76,
+        "decoded": {
+          "raw_uint": 118
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "22163B",
+    "signal": "tran_rat",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 87,
+    "values": [
+      {
+        "raw": "FF5C",
+        "count": 87,
+        "decoded": {
+          "raw_uint": 65372
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "221674",
+    "signal": "tft1",
+    "identity": "corroborada",
+    "scale": "candidata",
+    "count": 98,
+    "values": [
+      {
+        "raw": "027F",
+        "count": 49,
+        "decoded": {
+          "raw_uint": 639,
+          "tft_c_candidate": 26.59722222222222
+        }
+      },
+      {
+        "raw": "027E",
+        "count": 49,
+        "decoded": {
+          "raw_uint": 638,
+          "tft_c_candidate": 26.52777777777778
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "2216B7",
+    "signal": "tc_slipact",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 99,
+    "values": [
+      {
+        "raw": "0000",
+        "count": 99,
+        "decoded": {
+          "raw_uint": 0
+        }
+      }
+    ]
+  },
+  {
+    "module": "7E1",
+    "command": "22180B",
+    "signal": "tft2",
+    "identity": "ordem",
+    "scale": "pendente",
+    "count": 89,
+    "values": [
+      {
+        "raw": "42",
+        "count": 89,
+        "decoded": {
+          "raw_uint": 66
+        }
+      }
+    ]
+  }
+]
